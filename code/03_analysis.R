@@ -177,6 +177,10 @@ ggsave("output/step_03/epidemiology_probabilities.png",
 ggsave("output/step_03/figure_01.png",
        width = 16, height = 24, units = "cm",
        dpi = 600, bg = "white")
+# Vector PDF for submission (cairo_pdf embeds the Open Sans font)
+ggsave("output/step_03/figure_01.pdf",
+       width = 16, height = 24, units = "cm",
+       device = cairo_pdf)
 
 
 # 5. Proportions ----
